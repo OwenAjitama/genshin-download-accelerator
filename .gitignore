@@ -1,0 +1,5 @@
+/dist/
+settings.ini
+*.user
+*.suo
+.vs/
